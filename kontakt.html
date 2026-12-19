@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Studio meja</title>
+  <meta name="description" content="Piši Studiu meja v Šoštanj in povej, kakšen plakat, znamko ali delavnico potrebuješ.">
+  <meta property="og:title" content="Kontakt | Studio meja">
+  <meta property="og:description" content="Piši Studiu meja v Šoštanj in povej, kakšen plakat, znamko ali delavnico potrebuješ.">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+  <header>
+  <nav class="meni" aria-label="Glavni meni">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="preference.html">Preference</a>
+    <a href="kontakt.html" class="trenutna" aria-current="page">Kontakt</a>
+  </nav>
+  </header>
+
+  <main>
+    <div class="naslovnica">
+      <h1><span class="velika velika-kontakt">Javi se</span></h1>
+    </div>
+    <div class="plosce">
+    <div class="plosca bela besedilo">
+      <h2>Povej idejo</h2>
+      <form class="obrazec" action="mailto:info@studio-meja.example" method="post" enctype="text/plain">
+        <label for="ime">Ime</label>
+        <input id="ime" name="ime" type="text" autocomplete="name" required>
+        <label for="eposta">E-pošta</label>
+        <input id="eposta" name="eposta" type="email" autocomplete="email" required>
+        <label for="sporocilo">Sporočilo</label>
+        <textarea id="sporocilo" name="sporocilo" rows="6"></textarea>
+        <button class="gumb" type="submit">Pošlji</button>
+      </form>
+    </div>
+    <div class="plosca vijolicna besedilo">
+      <h2>Najdeš nas</h2>
+      <p><strong>Studio meja</strong><br>Šoštanj, Slovenija</p>
+      <p><a href="mailto:info@studio-meja.example">info@studio-meja.example</a></p>
+      <p>Napiši, kaj pripravljaš, do kdaj to potrebuješ in kje bo viselo. Gumb odpre tvoj poštni program z izpolnjenim sporočilom.</p>
+    </div>
+    </div>
+  </main>
+
+  <footer class="noga">
+    <p>Studio meja, Šoštanj. Avtorica strani: <strong>Urša Logar</strong></p>
+  </footer>
+</body>
+</html>

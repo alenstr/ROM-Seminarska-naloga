@@ -1,0 +1,462 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #111111;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+p {
+  margin: 0 0 20px 0;
+}
+
+header {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+.meni {
+  display: flex;
+  padding: 35px 35px 0 35px;
+}
+
+.meni a {
+  margin-right: 35px;
+  color: black;
+  font-size: 24px;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.meni a:nth-child(3) {
+  margin-left: auto;
+}
+
+.meni a:last-child {
+  margin-right: 0;
+}
+
+.meni a:hover {
+  color: #3516ad;
+}
+
+.meni a.trenutna {
+  border-bottom: 4px solid black;
+}
+
+.naslovnica {
+  position: relative;
+  overflow: hidden;
+  margin-top: 8px;
+  padding-top: 70px;
+  background-color: #ea3b30;
+  border-radius: 14px 14px 0 0;
+}
+
+.naslovnica h1 {
+  margin: 0;
+  font-weight: 400;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.velika {
+  display: block;
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: 50vw;
+  line-height: 0.9;
+  white-space: nowrap;
+}
+
+.velika-about {
+  font-size: 42vw;
+}
+
+.velika-preference {
+  font-size: 39vw;
+}
+
+.velika-kontakt {
+  font-size: 35vw;
+}
+
+.studio {
+  position: absolute;
+  left: 35px;
+  bottom: 40px;
+  color: black;
+  font-size: 6vw;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 4px 4px 0 #16c4cf;
+}
+
+.trak {
+  overflow: hidden;
+  background-color: white;
+  color: #ea3b30;
+  border-radius: 0 0 14px 14px;
+}
+
+.trak div {
+  display: flex;
+  width: max-content;
+  padding: 10px 0;
+  font-size: 30px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  animation: trak 40s linear infinite;
+}
+
+.trak span {
+  padding-right: 20px;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+}
+
+.trak span:nth-child(even) {
+  font-family: Georgia, serif;
+  font-weight: bold;
+}
+
+@keyframes trak {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.plosce {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 6px 4px 0 4px;
+}
+
+.plosca {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.besedilo {
+  padding: 50px 40px;
+}
+
+.plosca h2 {
+  margin: 0 0 25px 0;
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.bela {
+  background-color: white;
+  color: #111111;
+}
+
+.rdeca {
+  background-color: #ea3b30;
+  color: #111111;
+}
+
+.vijolicna {
+  background-color: #3516ad;
+}
+
+.limeta {
+  background-color: #c8f53c;
+  color: #3516ad;
+}
+
+.mreza {
+  background-image:
+    linear-gradient(black 2px, transparent 2px),
+    linear-gradient(to right, black 2px, transparent 2px);
+  background-size: 30px 30px;
+}
+
+.kolut {
+  height: 44vw;
+}
+
+.kolut img {
+  display: block;
+  width: 29vw;
+  height: 29vw;
+  margin: 7.5vw auto 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.kolut svg {
+  position: absolute;
+  top: -1vw;
+  left: 50%;
+  width: 46vw;
+  height: 46vw;
+  margin-left: -23vw;
+  animation: vrti 60s linear infinite;
+}
+
+.kolut text {
+  fill: #3516ad;
+  font-family: Georgia, serif;
+  font-size: 84px;
+  font-weight: bold;
+}
+
+@keyframes vrti {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.predstavitev {
+  border-radius: 0;
+}
+
+.predstavitev img {
+  display: block;
+  width: 100%;
+  height: 22vw;
+  object-fit: cover;
+}
+
+.predstavitev .besedilo {
+  padding: 25px 40px;
+}
+
+.predstavitev h2 {
+  margin-bottom: 10px;
+}
+
+.gumb {
+  display: inline-block;
+  padding: 14px 24px;
+  border: 2px solid;
+  border-radius: 30px;
+  font-size: 17px;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.gumb:hover {
+  background-color: #c8f53c;
+  color: black;
+}
+
+.izbire {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.izbire .plosca {
+  min-height: 420px;
+}
+
+.izbire p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.izbire .limeta p {
+  padding: 15px;
+  background-color: #c8f53c;
+  border-radius: 8px;
+}
+
+.naprej {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.naprej p {
+  margin: 0;
+  font-size: 22px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 25px;
+  padding: 12px;
+  border: 3px solid #111111;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 18px;
+}
+
+.obrazec .gumb {
+  background-color: #111111;
+  color: white;
+}
+
+.obrazec .gumb:hover {
+  background-color: #3516ad;
+}
+
+.noga {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 35px;
+  font-size: 16px;
+}
+
+.noga p {
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .meni a {
+    margin-right: 20px;
+    font-size: 17px;
+  }
+
+  .plosca h2 {
+    font-size: 50px;
+  }
+
+  .besedilo,
+  .predstavitev .besedilo {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 760px) {
+  .meni {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 15px 15px 0 15px;
+  }
+
+  .meni a,
+  .meni a:nth-child(3) {
+    width: 50%;
+    margin: 0 0 12px 0;
+    font-size: 15px;
+  }
+
+  .meni a:nth-child(even) {
+    text-align: right;
+  }
+
+  .meni a.trenutna {
+    border-bottom: none;
+    text-decoration: underline;
+  }
+
+  .naslovnica {
+    padding-top: 95px;
+  }
+
+  .velika {
+    font-family: Arial, sans-serif;
+    font-size: 31vw;
+    font-weight: 900;
+    line-height: 1;
+  }
+
+  .velika-about {
+    font-size: 28vw;
+  }
+
+  .velika-preference {
+    font-size: 26vw;
+  }
+
+  .velika-kontakt {
+    font-size: 22vw;
+  }
+
+  .studio {
+    display: block;
+    position: static;
+    padding-left: 15px;
+    font-size: 9vw;
+    text-align: left;
+    text-shadow: 2px 2px 0 #16c4cf;
+  }
+
+  .trak div {
+    font-size: 20px;
+  }
+
+  .plosce,
+  .izbire {
+    grid-template-columns: 1fr;
+  }
+
+  .kolut {
+    height: 88vw;
+  }
+
+  .kolut img {
+    width: 58vw;
+    height: 58vw;
+    margin-top: 15vw;
+  }
+
+  .kolut svg {
+    top: -2vw;
+    width: 92vw;
+    height: 92vw;
+    margin-left: -46vw;
+  }
+
+  .predstavitev img {
+    height: 70vw;
+  }
+
+  .izbire .plosca {
+    min-height: 0;
+  }
+
+  .naprej,
+  .noga {
+    display: block;
+  }
+
+  .naprej p,
+  .noga p {
+    margin-bottom: 20px;
+  }
+
+  .noga {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 360px) {
+  .meni a,
+  .meni a:nth-child(3) {
+    font-size: 12px;
+  }
+}
